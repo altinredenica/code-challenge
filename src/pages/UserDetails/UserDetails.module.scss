@@ -1,0 +1,139 @@
+.userDetailsPage {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 85vh;
+    padding: 30px;
+
+    .backLink {
+        width: 100%;
+        max-width: 800px;
+        margin-bottom: 15px;
+        text-align: left;
+        position: absolute;
+        top: 5%;
+        left: 3%;
+
+        a {
+            color: #970000;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.2s ease;
+
+            &:hover {
+            color: #c43c3c;
+            text-decoration: underline;
+            }
+        }
+    }
+
+    .card {
+        display: flex;
+        background: #fff;
+        border-radius: 16px;
+        box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+        overflow: hidden;
+        max-width: 800px;
+        width: 100%;
+        
+
+        .sidebar {
+            background: linear-gradient(135deg, #970000, #c43c3c);
+            color: #fff;
+            padding: 30px 20px;
+            text-align: center;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            
+
+            .avatar {
+                width: 80px;
+                height: 80px;
+                border-radius: 50%;
+                background: #fff;
+                color: #970000;
+                font-size: 2rem;
+                font-weight: bold;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                margin-bottom: 15px;
+            }
+
+            .name {
+                font-size: 1.5rem;
+                font-weight: 600;
+                margin-bottom: 0;
+            }
+
+            .username {
+                font-size: 0.9rem;
+                opacity: 0.8;
+            }
+        }
+    
+
+        .info {
+            flex: 2;
+            padding: 30px;
+            color: #333;
+
+            h3, .addressTitle {
+                margin-top: 0;
+                margin-bottom: 10px;
+                color: #970000;
+                font-size: 1.2rem;
+            }
+
+            .addressTitle {
+                padding-top: 20px;
+            }
+
+            p {
+                margin: 6px 0;
+                line-height: 1.5;
+
+                span {
+                font-weight: 600;
+                color: #222;
+                }
+
+                a {
+                color: #0077cc;
+                text-decoration: none;
+
+                &:hover {
+                    color: #970000b6;
+                    text-decoration: underline;
+                }
+                }
+            }
+        }
+
+    }
+
+    .loading {
+        text-align: center;
+        margin-top: 40px;
+        font-size: 1.2rem;
+        color: #666;
+    }
+
+    @media (max-width: 768px) {
+        .card {
+            flex-direction: column;
+            margin-top: 2rem;
+
+            .sidebar {
+                padding: 20px;
+            }
+
+            .info {
+                padding: 20px;
+            }
+        }
+    }
+}

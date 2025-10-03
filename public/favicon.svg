@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="100" height="100"><svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M3.11384 -1.43394e-05H96.7854C98.4977 -1.43394e-05 99.8992 1.44347 99.8992 3.20987V96.5854C99.8992 98.3505 98.4977 99.7953 96.7854 99.7953H3.11384C1.40051 99.7953 0 98.3505 0 96.5854V3.20987C0 1.44347 1.40051 -1.43394e-05 3.11384 -1.43394e-05Z" fill="#BF1D23"></path>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M31.668 17.042C35.5994 52.1488 48.4559 79.8979 67.7693 100H45.7814C30.9064 79.651 26.4757 30.8079 31.668 17.042" fill="white"></path>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M100 12.8483V31.533C65.9513 30.7294 36.6728 44.2246 10.8637 65.507C24.7546 37.509 56.4472 21.0282 100 12.8483Z" fill="white"></path>
+</svg><style>@media (prefers-color-scheme: light) { :root { filter: none; } }
+@media (prefers-color-scheme: dark) { :root { filter: none; } }
+</style></svg>
